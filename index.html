@@ -363,7 +363,7 @@
     <div class="header-inner">
       <p class="app-name">SafeTravels</p>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective&nbsp;date:&nbsp;27&nbsp;September&nbsp;2026 &nbsp;·&nbsp; Last&nbsp;updated:&nbsp;25&nbsp;November&nbsp;2026</p>
+      <p class="meta">Effective&nbsp;date:&nbsp;27&nbsp;September&nbsp;2026 &nbsp;·&nbsp; Last&nbsp;updated:&nbsp;30&nbsp;November&nbsp;2026</p>
     </div>
   </header>
 
@@ -443,7 +443,9 @@
     <h3><span class="sub">1.6</span> Push notification tokens</h3>
     <p>
       Your device's Firebase Cloud Messaging (FCM) token is stored in your account to
-      deliver qualifying governed travel alerts. You can withdraw notification permission at any time in your
+      deliver qualifying governed travel alerts, including notices of official-advice updates. If you activate
+      a route watch, FCM also carries its notification with your account and trip identifiers so the app can
+      open the trip for the correct signed-in account. You can withdraw notification permission at any time in your
       device settings.
     </p>
 
@@ -571,6 +573,26 @@
         Places you choose to save remain part of your trip plan under this policy’s existing retention rules.
         Per-account daily usage counts and daily/monthly totals enforce limits, without recording the route or search text.
         <a href="https://www.tomtom.com/privacy/" target="_blank" rel="noopener">TomTom privacy information</a>.</p>
+        <h4>Optional saved-route checks before departure</h4>
+        <p>If you activate a route watch, SafeTravels checks the saved road route at the times shown before you
+        confirm. At each check that runs, our server sends the saved route points and chosen departure time to
+        TomTom as described above. As for an on-demand route brief, it also requests MET Norway forecasts for
+        rounded route points (below) and counts toward the usage limits described above. A check may be skipped
+        because of capacity, timing, an earlier notification, or changes to the trip, route or plan. The server keeps the watch linked to your account, its trip identifier, route
+        revision, departure time, planned check times and operational status. It does not keep TomTom route geometry,
+        incident responses or incident identifiers. It may attempt at most one push notification per watch about road problems reported at
+        that check. The watch records the time of that attempt, not the provider response. This is a finite planning feature, not continuous location tracking or emergency monitoring.
+        Stopping the watch, deleting its trip or deleting the account removes the watch record. The watch
+        expires at departure and is removed shortly afterwards by the periodic server sweep. If it ends earlier, its route and trip
+        inputs are removed and its remaining status and operational times are kept for up to seven days.</p>
+        <h4>Offline advice copies and trip-change comparisons</h4>
+        <p>When you choose to save an offline advice copy, the permitted official advice, its source links and dates,
+        and the trip label are stored on your device for that account and trip. The copy expires two days after the
+        trip ends, with a maximum of 30 days after saving, and is removed when next opened after expiry. You can
+        remove it sooner; signing out or deleting the trip on that device also removes it. A copy on another device remains
+        until its expiry, removal or sign-out there. Local brief snapshots
+        support comparisons when you open a trip or Home; these snapshots stay on the device and are removed on
+        sign-out or trip deletion on that device. Saving a copy does not refresh the advice's source-check date.</p>
         <h4>Weather forecasts along the route (MET Norway)</h4>
         <p>SafeTravels’ server requests forecasts from the Norwegian Meteorological Institute (MET Norway) for a few
         points along the route. Coordinates are rounded to two decimal places (about 1 km); we do not attach an
